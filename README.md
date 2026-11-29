@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I am Ctrivedi 👋</h1>
+<h1 align="center">Hi, I am CTrivedi 👋</h1>
 <h3 align="center">AI Solutions Architect · IT Team Lead · Building practical AI for real businesses</h3>
 
 <p align="center">
