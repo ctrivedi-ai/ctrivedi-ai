@@ -1,10 +1,6 @@
 <h1 align="center">Hi, I am CTrivedi 👋</h1>
 <h3 align="center">AI Solutions Architect · IT Team Lead · Building practical AI for real businesses</h3>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=ctrivedi-ai&style=for-the-badge&color=7F52FF&label=Profile+views" alt="Profile views"/>
-</p>
-
 ---
 
 ### 🧠 About
