@@ -32,10 +32,9 @@ I've spent 20+ years designing and shipping enterprise software: supply chain fo
 
 ### 🧰 Toolbox
 
-| | |
-|---|---|
-| **AI & agents** | `Claude` `MCP` `Python` `TypeScript` `Semantic Kernel` |
-| **Platform & engineering** | `C#` `ASP.NET Core` `Blazor` `SQL Server` `Azure` `AWS` `Docker` `Kubernetes` `GitHub Actions` |
+**AI & agents:** `Claude` `MCP` `Python` `TypeScript` `Semantic Kernel`
+
+**Platform & engineering:** `C#` `ASP.NET Core` `Blazor` `SQL Server` `Azure` `AWS` `Docker` `Kubernetes` `GitHub Actions`
 
 ### 🤝 Let's talk
 
